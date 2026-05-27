@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | ONE PIECE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .font-headline { font-family: 'Epilogue', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#454545",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary": "#5e5e5e",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "surface": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "primary": "#5e5e5e",
+                        "surface-container": "#eeeeee",
+                        "secondary": "#735c00",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#b3b3b3",
+                        "outline": "#7f7663",
+                        "secondary-fixed-dim": "#e9c349",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#d0c5af",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-secondary-container": "#745c00",
+                        "on-surface-variant": "#4d4635",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#454545",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary-fixed": "#ffe088",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "on-secondary-fixed-variant": "#574500",
+                        "inverse-on-surface": "#f1f1f1",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary-container": "#b4b3b3",
+                        "surface-bright": "#f9f9f9",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#fed65b",
+                        "surface-dim": "#dadada"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-secondary-fixed-dim/30">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl text-zinc-900 dark:text-zinc-50 shadow-sm fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full max-w-none">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-2xl font-black tracking-tighter font-headline">ONE PIECE</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Checkout Forms -->
+<div class="lg:col-span-7 space-y-12">
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="font-headline text-4xl font-black tracking-tighter opacity-10">01</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">Delivery Details</h2>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Full Name</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="e.g. Kasun Perera" type="text"/>
+</div>
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Phone Number</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="+94 77 123 4567" type="tel"/>
+</div>
+</div>
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Delivery Address</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="Street name and number" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">City</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="Colombo" type="text"/>
+</div>
+<div class="relative group md:col-span-2">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Postal Code (Optional)</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="00100" type="text"/>
+</div>
+</div>
+</form>
+</section>
+<div class="w-10 h-[2px] bg-secondary"></div>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="font-headline text-4xl font-black tracking-tighter opacity-10">02</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">Payment Method</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Card Selection (Active State) -->
+<div class="relative p-6 bg-surface-container-lowest border-2 border-secondary group cursor-pointer shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary text-3xl">credit_card</span>
+<div class="w-4 h-4 rounded-full border-4 border-secondary"></div>
+</div>
+<p class="font-bold text-sm tracking-tight mb-1">Credit / Debit Card</p>
+<p class="text-xs text-on-surface-variant/70 leading-relaxed">Secure payment via Stripe gateway. All major cards accepted.</p>
+</div>
+<!-- COD Selection -->
+<div class="relative p-6 bg-surface-container border-2 border-transparent hover:border-outline-variant transition-all cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl group-hover:text-on-surface">payments</span>
+<div class="w-4 h-4 rounded-full border-2 border-outline-variant"></div>
+</div>
+<p class="font-bold text-sm tracking-tight mb-1">Cash on Delivery</p>
+<p class="text-xs text-on-surface-variant/70 leading-relaxed">Pay in cash upon receiving your order at your doorstep.</p>
+</div>
+</div>
+<div class="mt-8 bg-surface-container-low p-8 space-y-4">
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Card Number</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="0000 0000 0000 0000" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">Expiry Date</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="MM / YY" type="text"/>
+</div>
+<div class="relative group">
+<label class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/60 block mb-1">CVV</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:border-secondary focus:ring-0 transition-colors placeholder:text-on-surface-variant/30 font-medium" placeholder="123" type="text"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-5 lg:sticky lg:top-24">
+<div class="bg-surface-container-lowest p-8 shadow-[0_10px_40px_rgba(26,28,28,0.06)]">
+<h3 class="font-headline text-xl font-bold tracking-tight mb-8">Order Summary</h3>
+<div class="space-y-6 mb-8">
+<!-- Product Item 1 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Minimalist high-end black tailored t-shirt display on neutral background with soft editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQRNuznTPrTXqMft3z2N6T43XGFVKtzG42Dz57XwrW6IuHq7q2HcJiCsCcHeomEiNovvV8Yu1022DvzoypsyGs4JgcIFTQ8pYV6-vegYPOOuvP8SjKYj4O6mU9SgVrURRHWJ0Gepz2BEDQa_3f6BQM8kIVCx62F-rpymzt6SLu_wYLgpoCvImnIaEFGUpJXDF4IFYKRmiUH7b5BjDpckf3LrNQmcHSrbISS882UotkG_HLntksAh-GNik4Oq_-lR6R_tTxoTV6Ioce"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-bold text-sm">Monolith Heavy Tee</h4>
+<p class="text-[10px] text-on-surface-variant/60 uppercase tracking-widest">Size: Large | Onyx</p>
+</div>
+<p class="font-headline font-bold text-sm">LKR 4,500.00</p>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Luxury denim trousers close-up showing texture and premium stitching in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcjdBXFdBNTtAWUdwfrxL70wk9fzTwmIrtlAOXBn-ENR06YGYQEnvOJA36dk5z1XgWfJF6ZWeR9-Oa7bXiHjN4LUdoVuVij34ugCvf4UvdBsFYFKmKxgSmBYtlP3ALIxfEoCpCVFaS7b2C_DI45mANgwOHbKmS0aSdtQwpC5i5aa_gAm3v8Hq_TJ3mQt24fhlbFmsPp4ldl_XIzr0n7crlGhkMgbEsXNT40U_cGThTemJwd_GWAMMoUgTyRK5U443OHVR6U60bkUPy"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-bold text-sm">Bespoke Raw Denim</h4>
+<p class="text-[10px] text-on-surface-variant/60 uppercase tracking-widest">Size: 32 | Indigo</p>
+</div>
+<p class="font-headline font-bold text-sm">LKR 12,800.00</p>
+</div>
+</div>
+</div>
+<div class="space-y-3 py-6 border-t border-outline-variant/30">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="font-medium text-on-surface">LKR 17,300.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Shipping</span>
+<span class="font-medium text-on-surface">LKR 450.00</span>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant">
+<div class="flex justify-between items-end mb-8">
+<span class="font-headline text-lg font-bold">Total</span>
+<div class="text-right">
+<span class="block text-[10px] text-secondary font-bold tracking-widest uppercase mb-1">Tax Included</span>
+<span class="font-headline text-2xl font-black text-on-surface">LKR 17,750.00</span>
+</div>
+</div>
+<button class="w-full bg-on-primary-fixed text-on-primary py-5 px-8 font-headline font-bold tracking-tight hover:bg-secondary transition-colors duration-300 flex items-center justify-center gap-3">
+<span>Place Order</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<div class="mt-6 flex items-center justify-center gap-2 opacity-40">
+<span class="material-symbols-outlined text-xs">lock</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Encrypted Secure Checkout</span>
+</div>
+</div>
+</div>
+<div class="mt-8 p-6 bg-secondary/5 border-l-2 border-secondary flex gap-4">
+<span class="material-symbols-outlined text-secondary">auto_awesome</span>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-secondary mb-1">Exclusive Drop</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">This order includes a "Bespoke" item. Expect a curated packaging experience with artisanal wax sealing.</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar (Mobile only suppression logic check: this is a transactional page, usually suppressed, but including as per shell rules for the global nav cluster consistency) -->
+<nav class="md:hidden bg-surface/80 backdrop-blur-xl fixed bottom-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-transparent">
+<div class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Explore</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-yellow-600 scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_mall</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Cart</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Saved</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Profile</span>
+</div>
+</nav>
+</body></html>

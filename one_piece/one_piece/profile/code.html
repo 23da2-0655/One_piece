@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;900&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#454545",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary": "#5e5e5e",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "surface": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "primary": "#5e5e5e",
+                    "surface-container": "#eeeeee",
+                    "secondary": "#735c00",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-container": "#b3b3b3",
+                    "outline": "#7f7663",
+                    "secondary-fixed-dim": "#e9c349",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#d0c5af",
+                    "tertiary-fixed": "#e3e2e2",
+                    "on-secondary-container": "#745c00",
+                    "on-surface-variant": "#4d4635",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-primary-fixed": "#1b1b1b",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary-container": "#454545",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary-fixed": "#ffe088",
+                    "surface-tint": "#5e5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-secondary-fixed-variant": "#574500",
+                    "inverse-on-surface": "#f1f1f1",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-container": "#b4b3b3",
+                    "surface-bright": "#f9f9f9",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "background": "#f9f9f9",
+                    "secondary-container": "#fed65b",
+                    "surface-dim": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .gold-gradient {
+        background: linear-gradient(135deg, #735c00 0%, #e9c349 100%);
+      }
+      body {
+        font-family: 'Manrope', sans-serif;
+      }
+      h1, h2, h3 {
+        font-family: 'Epilogue', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-secondary-fixed">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm flex justify-between items-center px-6 h-16 w-full max-w-none">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-zinc-900 dark:text-zinc-50 cursor-pointer hover:opacity-70 transition-opacity">menu</span>
+<span class="text-2xl font-black tracking-tighter text-zinc-900 dark:text-zinc-50">ONE PIECE</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8 font-['Epilogue'] tracking-tight font-bold text-zinc-500 dark:text-zinc-400">
+<a class="hover:opacity-70 transition-opacity" href="#">New Arrivals</a>
+<a class="hover:opacity-70 transition-opacity" href="#">Collections</a>
+<a class="text-yellow-600 dark:text-yellow-500" href="#">Profile</a>
+</div>
+<span class="material-symbols-outlined text-zinc-900 dark:text-zinc-50 cursor-pointer hover:opacity-70 transition-opacity">shopping_bag</span>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-4 md:px-8 max-w-6xl mx-auto">
+<!-- Profile Header -->
+<header class="mb-12 flex flex-col md:flex-row items-center md:items-end gap-8">
+<div class="relative group">
+<div class="w-32 h-32 md:w-44 md:h-44 bg-surface-container-high overflow-hidden rounded-lg shadow-sm">
+<img class="w-full h-full object-cover" data-alt="portrait of a stylish man with sharp features wearing a minimalist black turtleneck against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATcgAL9vMyt9f9f2T9QjkNafYvGVLD_kgPsXonKU53DsZrugYaTWezZ3imh0eOQVjcr2E_NUhhQop3VnnKQ9o1OwrqNfZpvhC4wX5719On555lPS3jKKrcxiJJ1uRHwT_Uwacu3lXIq0Z2gJI1XM9XlimrYITDZ4zRuBtO1z-r3L8gb4rahZvjOXNA2Qk1qrJdblan-lOeZZv7WN800lrAmWH5NIrEtvT-TLA3TVVaJhp5CWDf_XDqC86WdqoY96YDMXcjPYbuXVLS"/>
+</div>
+<button class="absolute -bottom-2 -right-2 bg-on-primary-fixed p-2 rounded-md shadow-lg text-on-primary flex items-center justify-center hover:bg-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<div class="text-center md:text-left flex-1">
+<div class="flex flex-col gap-1">
+<span class="text-secondary font-label text-[10px] uppercase tracking-widest font-bold">Member Since 2023</span>
+<h1 class="text-4xl md:text-5xl font-black tracking-tighter text-on-surface uppercase">Aaryan Perera</h1>
+<p class="text-on-surface-variant font-body">aaryan.perera@monolith.lk</p>
+</div>
+</div>
+<div class="w-full md:w-auto">
+<button class="w-full md:w-auto px-8 py-3 gold-gradient text-on-primary font-bold tracking-tight rounded-md flex items-center justify-center gap-2 hover:opacity-90 transition-all duration-300 shadow-xl shadow-secondary/10">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                    PREMIUM MEMBER
+                </button>
+</div>
+</header>
+<!-- Bento Layout for Sections -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+<!-- My Orders: Recent History (Large Vertical Block) -->
+<section class="md:col-span-8 bg-surface-container-lowest p-8 rounded-lg shadow-sm">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-2xl font-black tracking-tighter flex items-center gap-3 uppercase">
+<span class="material-symbols-outlined text-secondary">history</span>
+                        My Orders
+                    </h2>
+<a class="text-xs font-bold uppercase tracking-widest text-secondary hover:underline underline-offset-4" href="#">View All</a>
+</div>
+<div class="space-y-6">
+<!-- Order Item 1 -->
+<div class="flex items-center gap-6 pb-6 border-b border-outline-variant/20 last:border-0 last:pb-0">
+<div class="w-20 h-24 bg-surface-container rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="luxury black wool overcoat flat lay on light grey surface high fashion studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUfN4RjCRX6w_ImfwcjBzrr4gFmIOqE10wSQqXo8ZOQSfIkX4SuSs_PYD9V6ZHw-XecvYtHjGBpJvN6Cm1thlP__I0y1lgvyIBRVorLg0gen7zy23vPKX3Yu3mS0nU9vJGRJTASN0aoSVwfVCNLoR7rbs-erbwwyqJcbFdUs0YL0zyjFQLSlbjYoJrieTKf2lSXt_bpEPaCiR9ZnVQPpozJmuFNWsOajH9Wa1mhOyN1hFEmcsKA1tBb-hjBcIsic-RBW5hIprI72M"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-lg">Midnight Wool Overcoat</h3>
+<span class="text-xs font-bold uppercase tracking-tighter px-2 py-1 bg-surface-container text-on-surface-variant">Shipped</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">Size: 42 | Order #OP-9921</p>
+<div class="flex justify-between items-center">
+<span class="font-black text-xl">LKR 42,500</span>
+<button class="text-xs font-bold uppercase tracking-widest border border-outline-variant px-4 py-1.5 hover:bg-on-surface hover:text-surface transition-colors">Details</button>
+</div>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="flex items-center gap-6 pb-6 border-b border-outline-variant/20 last:border-0 last:pb-0">
+<div class="w-20 h-24 bg-surface-container rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="premium leather minimalist sneakers in white and cream lighting soft shadows fashion photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARj18fByYjWrNZF2RCf8JNAkTO-cPZKCExFAkgJIzcZhQMD3svds-lYOEFqJbRu3CgQ5mp3x7fJC5drVt8UVJkqPnYfrsVWNFikKWv-Xku8WCUrVT50HQKMKHhNxvHK8EfBtxktEmq0w69w1VA6gumxsf99pPaJSfWGILI__pOrLs1Ljc5f0jOC3-w-HmWN0rwMHxY8ha8Krq0-s29z7ND188IWtFGKF8r-OC1vuKZEURSRUoKdzBkUEaN1PeT5m3aEYiE3Qyrh_BR"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-lg">Monolith Sneakers v2</h3>
+<span class="text-xs font-bold uppercase tracking-tighter px-2 py-1 bg-secondary-container text-on-secondary-container">Delivered</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">Size: 10 | Order #OP-8854</p>
+<div class="flex justify-between items-center">
+<span class="font-black text-xl">LKR 18,900</span>
+<button class="text-xs font-bold uppercase tracking-widest border border-outline-variant px-4 py-1.5 hover:bg-on-surface hover:text-surface transition-colors">Reorder</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sidebar Navigation/Actions (Right Column) -->
+<div class="md:col-span-4 space-y-6">
+<!-- Saved Items Quick Access -->
+<section class="bg-on-primary-fixed text-on-primary p-6 rounded-lg shadow-xl">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-xl font-black tracking-tighter uppercase flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed-dim">favorite</span>
+                            Saved Items
+                        </h2>
+<span class="bg-secondary px-2 py-0.5 text-[10px] font-bold rounded">12</span>
+</div>
+<div class="flex -space-x-4 mb-6">
+<div class="w-12 h-12 rounded-full border-2 border-on-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="silk dress shirt close up texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoEeVkKnHTeLSJoyN5RtQSwLFyuoKG0CgVc6gt_-h1RLAXMJCbOj8SS75j8EzfkxQzcb86yee2X3Vi-0eVbqId-Ofb0DubRUqGDI5vqwdOGGCKiclWiQHBTJpCV5wuhNVdf3eRsgDkBE3zTIrTyRl8K3NyFNOzpy90ZDewBj4zKORijlLIPFpvZARrDt_cXJ6uPnlRML_gVyNyIJzSxhdAkfSkdpBi1zuZykcDP8nL_BThht2-HYZMo1sLkqNGQbQCQDDrm-l11yiv"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-on-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="black denim jacket studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqc6Zc-FLXV9eKRISQ0urpzO-FQsNnJbx2dVTtu_davl3j8SuN9g7LpnTsjTTQ_9vqGo3jqHQDwJbk25Pl60gxGJKs9kcUcB58s1MDH6raLohTIPNtsBmj9Z89ZW2Oc5tg8d5RdE5HMvnSuRW98yBp2u2SDDDR2dImSKOY4JZmlILcwHrdN9pBRKFPB8aSOb3senO_G0mu40jBloOiRM3cX9hiGFbYFLjfFGkUmQMdSXtXRwmoMDDn4fDOMFpQlYm_hOJr2F8l9VU0"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-on-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="premium white t-shirt hanging" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEk73cV4TjaW3WYgeWglxxVIatZIPwAqj5cIObpnZdPG0qqwIz9VB61lGtsnyIle39_TOvKB1nT19sAryRCRUKZDuFdsET0X6mOOWMi_VUMvHlWVHU82qHPTHHMmH_WHDbKK-G3qwvNdDBVgUnK1l7uzn2Ike1pToQzIJLYqpt3oHDY7lr2nf5Ni9EQ7dUJZAaL02IaApqWpRVEnWYw4IxfA6FF7jC26N7YkV7xL8_OggSqLDu8C5NdOEKBzTNxw1RJzU5LMg1y-zq"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-on-primary-fixed bg-surface-container-high flex items-center justify-center text-on-surface text-xs font-bold">
+                            +9
+                        </div>
+</div>
+<button class="w-full py-2 border border-outline-variant/30 text-xs font-bold uppercase tracking-widest hover:bg-surface hover:text-on-surface transition-colors">Open Wishlist</button>
+</section>
+<!-- Shipping Addresses -->
+<section class="bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+<h2 class="text-lg font-black tracking-tighter uppercase mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+                        Default Address
+                    </h2>
+<div class="text-sm space-y-1 text-on-surface-variant">
+<p class="font-bold text-on-surface">Primary Residence</p>
+<p>No 42, Galle Road</p>
+<p>Colombo 03, Sri Lanka</p>
+<p>+94 77 123 4567</p>
+</div>
+<button class="mt-4 text-xs font-bold uppercase tracking-widest text-secondary flex items-center gap-1 hover:opacity-70">
+                        Manage Addresses
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</section>
+<!-- Settings & Preferences -->
+<section class="bg-surface-container-lowest p-6 rounded-lg shadow-sm divide-y divide-outline-variant/10">
+<div class="py-3 flex justify-between items-center group cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors">person_outline</span>
+<span class="text-sm font-medium">Personal Information</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="py-3 flex justify-between items-center group cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors">notifications_none</span>
+<span class="text-sm font-medium">Notification Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="py-3 flex justify-between items-center group cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors">payments</span>
+<span class="text-sm font-medium">Payment Methods</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="py-3 flex justify-between items-center group cursor-pointer text-error">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm font-bold uppercase tracking-widest">Logout</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Signature Gold Thread Divider -->
+<div class="my-16 flex justify-center">
+<div class="w-10 h-0.5 bg-secondary"></div>
+</div>
+<!-- Personalized Recommendations Preview -->
+<section class="mt-16">
+<h2 class="text-3xl font-black tracking-tighter uppercase mb-8 text-center">Curated For You</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded shadow-sm mb-4 transition-all duration-500 group-hover:shadow-xl group-hover:-translate-y-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="man in high end tailored charcoal suit architectural pose soft directional light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ7xPFlrfbL5KdiDst1fLiQEnNB95yjkx5a-Kis6ICEQ1_UWKKFJOcNZZtVfoQpYQla6fTxQldigZswufgQJq7BesFH6VaCb7hfHisqVGD-OKTfagCSEw5O1VQ6Y1U7_ifSr61By2l6khkL-a70pO74o6g8Au7o4EUh9g_SHKPKvzGZn0EUApRX4QZvBD8--syxARCThp_6_WhTCVWCVUfnC09NE8p2OYGcLGZ-LrzLhKx4_R--QBwWTSMtXWcPr8y3psZbVmZdpxg"/>
+</div>
+<h4 class="font-bold text-sm tracking-tight mb-1">Tailored Tech Suit</h4>
+<span class="text-secondary font-black">LKR 58,000</span>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded shadow-sm mb-4 transition-all duration-500 group-hover:shadow-xl group-hover:-translate-y-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="minimalist white watch with leather strap high fashion still life" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjT98lnZQISwMnWQZ5k9JLT9kg_KAx5IN1w4394nzRghbjEnye6QRNtBHcJJfgGFC1Nfj6FP24BZTzDJc9mTOYLkr3S7gmsfx5sEcq3InQlr-X6mtvQNgKwkrl4rQscoFaTTe6aeOiU59GpAimsEXfP84YK0AL8C1MCG-xh5uzPGbOKLr0IsQPU36VUp3mGibdsvNZjOYGXDOwTEQSua8TnTMVlMqjWS_nv5lNzyq2VVGZinzsk082F8LOvZ3mGRR7LpUhPjwswli2"/>
+</div>
+<h4 class="font-bold text-sm tracking-tight mb-1">Chronos Minimalist</h4>
+<span class="text-secondary font-black">LKR 32,500</span>
+</div>
+<div class="group cursor-pointer hidden md:block">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded shadow-sm mb-4 transition-all duration-500 group-hover:shadow-xl group-hover:-translate-y-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="premium cotton sweatshirt in olive green flat lay editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeYmIYtXwe_fAMuVQqqCnm-DuZ3h3phTakfcor9LAjcqBvWj9-YvnYKnJNK_iOi1sf6_4Z-X4etR8eSo8mw41erXe5GLn7fCGh7Mxxm1EFWALWjZt1twJ1ufL-Y-fm7tUkda-BZK6zrfeEQmajTtL38LCHsJKeflwHDwlAjhonPVO7YI0uVNNQnZSLaMC0BpyJd9KKoJjZo6n7IprobsTYeyIMfNzC83zeP9l420807gKCDD7pYickcQRtsKYTn8r1lNZCuceXE44J"/>
+</div>
+<h4 class="font-bold text-sm tracking-tight mb-1">Urban Hoodie</h4>
+<span class="text-secondary font-black">LKR 12,900</span>
+</div>
+<div class="group cursor-pointer hidden md:block">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded shadow-sm mb-4 transition-all duration-500 group-hover:shadow-xl group-hover:-translate-y-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="luxury acetate sunglasses black frame against architectural concrete background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFwcFvn7KtmhTQq3YF29d3w_7aNTKt31ZSw6XwXkhTIiNAlIRPiXr-fDLl2B28Ym8EMsIc0pyMHOoucbB0pwPKbNcpLzHx0GGvW-N-MO1PvcC5L73KCYBWmabUfpekVrwty7-RVfUiQijqOsD6lZS6r0QVctp0LibDDALdiyuddACHSukMDHiNUVtoSFzOp9UW8ToL8WePtF4XeJ4765h7tuOT1G9Ma79KVJvNwktJ4oFISsEKg4S3NrPw0BZ87ZU8BkNbwtwFnuJT"/>
+</div>
+<h4 class="font-bold text-sm tracking-tight mb-1">Phantom Shades</h4>
+<span class="text-secondary font-black">LKR 14,500</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl flex justify-around items-center h-20 pb-safe w-full px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer">home</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer">search</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer">local_mall</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer">favorite</span>
+<span class="material-symbols-outlined text-yellow-600 dark:text-yellow-500 scale-110 cursor-pointer" style="font-variation-settings: 'FILL' 1;">person</span>
+</nav>
+</body></html>

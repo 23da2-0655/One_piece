@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396414173734",
+    "project_id": "one-piece-a4ded",
+    "storage_bucket": "one-piece-a4ded.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396414173734:android:2002b1febd561b74d91ce7",
+        "android_client_info": {
+          "package_name": "com.example.fashion_store2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXCwP_WWUfLt0gLFvVPqMY2E0EFzjLa2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#454545",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary": "#5e5e5e",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "surface": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "primary": "#5e5e5e",
+                    "surface-container": "#eeeeee",
+                    "secondary": "#735c00",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-container": "#b3b3b3",
+                    "outline": "#7f7663",
+                    "secondary-fixed-dim": "#e9c349",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#d0c5af",
+                    "tertiary-fixed": "#e3e2e2",
+                    "on-secondary-container": "#745c00",
+                    "on-surface-variant": "#4d4635",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-primary-fixed": "#1b1b1b",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary-container": "#454545",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary-fixed": "#ffe088",
+                    "surface-tint": "#5e5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-secondary-fixed-variant": "#574500",
+                    "inverse-on-surface": "#f1f1f1",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-container": "#b4b3b3",
+                    "surface-bright": "#f9f9f9",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "background": "#f9f9f9",
+                    "secondary-container": "#fed65b",
+                    "surface-dim": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-no-border {
+            border: none !important;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .editorial-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .stagger-item:nth-child(even) {
+                margin-top: 40px;
+            }
+        }
+        @media (min-width: 1024px) {
+            .editorial-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl text-zinc-900 dark:text-zinc-50 shadow-sm fixed top-0 w-full z-50 tonal-shift-no-border">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-none">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="text-2xl font-black tracking-tighter text-zinc-900 dark:text-zinc-50 font-['Epilogue'] tracking-tight font-bold">ONE PIECE</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Search & Editorial Headline -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+<div class="max-w-2xl">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter mb-4 leading-none">THE NEW<br/>STANDARD</h1>
+<div class="w-10 h-0.5 bg-secondary mb-6"></div>
+<p class="font-body text-on-surface-variant max-w-md">Curated precision for the modern masculine wardrobe. Exploring the intersection of brutalist architecture and textile innovation.</p>
+</div>
+<div class="relative w-full md:w-80 group">
+<input class="w-full bg-transparent border-none border-b-2 border-outline-variant py-3 px-0 focus:ring-0 focus:border-secondary transition-colors font-label uppercase tracking-widest text-xs placeholder:text-outline" placeholder="Search collection..." type="text"/>
+<span class="material-symbols-outlined absolute right-0 top-3 text-on-surface-variant">search</span>
+</div>
+</div>
+</section>
+<!-- Filter & Sort Bar -->
+<section class="mb-16 sticky top-16 z-40 bg-surface py-4 flex flex-wrap items-center justify-between gap-4">
+<div class="flex gap-4 overflow-x-auto pb-2 no-scrollbar md:pb-0">
+<button class="font-label text-[10px] uppercase tracking-[0.2em] px-4 py-2 bg-on-primary-fixed text-on-primary rounded-md flex items-center gap-2">
+                    ALL COLLECTIONS
+                </button>
+<button class="font-label text-[10px] uppercase tracking-[0.2em] px-4 py-2 text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2">
+                    OUTERWEAR
+                </button>
+<button class="font-label text-[10px] uppercase tracking-[0.2em] px-4 py-2 text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2">
+                    ESSENTIALS
+                </button>
+<button class="font-label text-[10px] uppercase tracking-[0.2em] px-4 py-2 text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2">
+                    DENIM
+                </button>
+</div>
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 font-label text-[10px] uppercase tracking-[0.2em] text-on-surface">
+<span class="material-symbols-outlined text-lg">tune</span>
+                    FILTER &amp; SORT
+                </button>
+</div>
+</section>
+<!-- Product Grid -->
+<div class="editorial-grid">
+<!-- Card 1 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="minimalist studio photography of a man wearing a high-quality heavy cotton charcoal grey t-shirt against a clean grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLkQuc1qEPZFll5PZUHdXCJkskmAqzUldP_9KFFRH7YqLPou-eGK0uyxVd7YwpWm3XyHOekld12HAYEw5hnE081zhysKazzqaUdy4PaVe3JW-zJRNRn6vQGn7gozK6vYu6Vp2l97-VI7Tr_yrTpbPitUz7CblgNtWAAas4Kd1xh8ygdLsNjhNUbcM0zv5Huw64QZtI718g3_EHki2SnEhI1eG0WqEcu2RbORIXK9BRMTwSoqBP7Im69Fl7sy-RBUcemB-vk9ckXxtv"/>
+<div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 font-label text-[10px] uppercase tracking-widest">NEW IN</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">ARCHITECTURAL TEE</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">CHARCOAL GREY</p>
+<p class="font-headline font-medium text-secondary">Rs. 4,800</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="professional model wearing tapered black raw denim jeans and leather boots, editorial fashion lighting, high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK3lIYuMKwv2KRFEebn5QKSjzJUYiDZdrTRtNLWhBv8wB1c9MdCIXwUtqrXl05kBDYI4R7Izjae_wVxtwAT7mHvohLTz-wEU9BIu4x5sBYD8PEUEPU6fDn9JDUOTD89geGZsBQZVnOPzY4gsfbXXkfh5bzl5w1it8FaooJIXQE-FGcPx3-tSNxs2_bxgCA2lXQigV6BGyNo1Uz2fNtp98gOWU_jFPPg5MFfv3sOotgEiwnxU847aiAZtHaMKJGBzPPM7URwhMKf1Gh"/>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">SCULPTED DENIM</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">OBSIDIAN BLACK</p>
+<p class="font-headline font-medium text-secondary">Rs. 9,500</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="fashion portrait of a man in a structured tan wool overcoat, soft natural lighting, high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApOri9aASOtvKJriwds6zXcR27GxuYK0d6sZYsNFZmSAwHn9TyvJuSKfrvQyAjuqW6DgfmCqbSvWekNeYIO-b-58egkHiwo0yrqei5ttQbPyH_k99kSRbQn5FkXrvicS6hNa57LtGSGVFG23eE4ZRyfOKPXLQzVKBSBshzXLp-21UtWF86KhLE7aSGcsRP5G-Rz0saY1nfluY_d3Ei3_wkEJfkyIy1Q3girtKWBSmmaLrkPMQsGyYS7GBcyJ9FC91AWI3tTMLehDQ4"/>
+<div class="absolute top-4 left-4 bg-on-surface text-on-primary px-3 py-1 font-label text-[10px] uppercase tracking-widest">LIMITED</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">MONOLITH OVERCOAT</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">DESERT OAT</p>
+<p class="font-headline font-medium text-secondary">Rs. 24,000</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="close up of a man wearing a premium white poplin button-down shirt with sharp collar detail, bright clean studio light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6FgldmctFaJTOOC_Xi_s2LabmNtWlGK7d0l6AbxisJJ037fE0v7N4jlmVesrskD03yQsczzTZb9w_FyEjPjjrVCiTJ-2m3AFgPBXzJiW7moEXHT8dHR2M1sNxahHLAhd2Pi7o23_zsYRkOChgsdH9OVzZjyxWyIWyxFa96zKghas4o1Ll5AlW_h3SsuA816r4o2Hn_GfP2aIaM8tlAUqp26MzCOqiO__3dk2kpjm1Pt0CBjRvcRVRRwaP4L_MeU_6dLgsgSVOkFBI"/>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">PRECISION SHIRT</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">PURE WHITE</p>
+<p class="font-headline font-medium text-secondary">Rs. 6,200</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="man wearing a heavy gauge knitted navy sweater in a minimal loft setting, soft window light, moody aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQM3ik4qrFQEsfTgxTizql4L5FCrgByEMlr2iZ8xBmPFN8J8NBWOTjP24wVw-cynzNpfB_eURhf2fEuOZQbj7XbRfS5ux_QFoQr99iEx5oN7SHg4R9N1ZyE1_aI7AHyhH-vP3Euar34Dv6zzPb0OXHtX80_V8kz78OjvcGJL2QJC6q8H__nNz7nz5xsIEArxMrLNsZYUq0Gfv1p9c9YBSbeES20qd54BWuSbOlUmTAlfoMLPVfxUhSsZJpzWRlCUsTLbGJDbmmRErr"/>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">TEXTURED KNT</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">DEEP NAVY</p>
+<p class="font-headline font-medium text-secondary">Rs. 8,900</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="editorial shot of high quality black pleated trousers on a male model, minimalist urban background, clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBOOVW2RFU6rCXGYauBZ5x8znLBaCEG5OeLUVwKQXhcha8JoL-mO1wxWHIjYnJDd2Smdv2ZKA3hOIZtUtj9QVZCUlPWnJgP_A-5JfDUtXoAivkGmHlJJNng1sqtBadp-KxW0yxov9Q--TAKYdZGXDoBrL1y2WIOpHqZx3JE7AlKefAx_5_hvGDt_YVdy4i6SWHZA1osuePKUNpj3wGSqYWiFfEtFINqFoIEr0shq08nIU_7aksCmY8JKtl-PDqMhmvigUjMIdLIv9U"/>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">FLUID TROUSER</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">MATTE BLACK</p>
+<p class="font-headline font-medium text-secondary">Rs. 7,500</p>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="man in a dark olive technical bomber jacket, cinematic lighting, futuristic urban fashion style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2lp_20ZSmI3t0EjSvnWfi3OHGiQzjS1EP1eL7fPMuj6sjeSjM5WmGinwYRp6cYDvJtJ3n4W-BgUG9kv4eUofr3b9QnTNeU4Wm5ijyRqNgGWUk6G_DND2_RfvBtcpuEbF3LmzZ8Uo10KxH_Nyvzg8URjZ5jVsDTnXeYsC56jrqEtIKyDSmSPq8Ulbk8IRZUt6SBgJh3V6JFTAiFCfAJjnV5w6ETRhuc915IRLIx5Kr7c4BtI4-U4FcUEi5D4M-lPrA_6pxyw292aR7"/>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">TECH SHELL</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">OLIVE DRAB</p>
+<p class="font-headline font-medium text-secondary">Rs. 15,500</p>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="stagger-item group flex flex-col space-y-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="male model wearing a grey melange hoodie with oversized fit, soft studio lighting, streetwear editorial" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUdZDIViBNI5azEFtmmhRmOiHerH3mChYE6LKb4r3mJ_SRLeEbxlZeVGkATxPfBo2KdeVqTkzePDyTLskbQ0xzQD7I-v_fuyxTVwBrpMGdtRrgrDG9cH_25csOn8kqTIqoh_lN4EGUGA_lJ0GEfZrajyiDQLTNrRlibZNhqLl3dfqWX_pdrz3LqawDcgXQx6RokfdV-nNXCvPeNhPEI-9SdjQuiuhxYWPWQmZEsid09dMIui_Q6d3gbEvweoKmB983cIIJ4EWbDPga"/>
+<div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 font-label text-[10px] uppercase tracking-widest">NEW IN</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline font-bold text-lg uppercase tracking-tight">OVERSYSTEM HOODIE</h3>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">HEATHER GREY</p>
+<p class="font-headline font-medium text-secondary">Rs. 11,000</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-24 flex items-center justify-center gap-8">
+<button class="font-label text-[10px] uppercase tracking-[0.3em] text-outline hover:text-on-surface transition-colors">PREVIOUS</button>
+<div class="flex gap-4">
+<span class="font-headline font-bold text-lg">01</span>
+<span class="font-headline font-bold text-lg text-outline">02</span>
+<span class="font-headline font-bold text-lg text-outline">03</span>
+</div>
+<button class="font-label text-[10px] uppercase tracking-[0.3em] text-on-surface hover:text-secondary transition-colors underline underline-offset-8 decoration-secondary">NEXT</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] fixed bottom-0 w-full z-50 rounded-t-none md:hidden tonal-shift-no-border">
+<div class="flex justify-around items-center h-20 pb-safe w-full px-4">
+<button class="text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">home</span>
+</button>
+<button class="text-yellow-600 dark:text-yellow-500 scale-110 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">local_mall</span>
+</button>
+<button class="text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</nav>
+<!-- Floating Action for Mobile -->
+<button class="fixed bottom-24 right-6 bg-on-surface text-on-primary w-14 h-14 rounded-full shadow-2xl flex items-center justify-center md:hidden z-50 hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</body></html>
